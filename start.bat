@@ -1,0 +1,1 @@
+mvn -f C:\library-management-system\pom.xml spring-boot:run -Dspring-boot.run.arguments="--server.port=8080"
